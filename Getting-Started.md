@@ -7,7 +7,7 @@ Alright, here’s how to get rolling with EAR (Epic AYS Remake):
    - The main engine file is included so you can see how everything works. Play around, and find bugs! This project file is called `Project.pmp`, and is in the root of the project.
 
 3. **Assets are pulled from GitHub**  
-   - Songs, characters, and stages live in the `assets` folder on GitHub.  
+   - Songs, characters, and stages live in the `public/files/` folder on GitHub.  
    - Also, a lot of things are unfinished — expect some chaos, and that’s okay.
 
 4. **Testing your contributions**  
