@@ -17,7 +17,7 @@ Alright, here’s the lowdown on how the EAR (Epic AYS Remake) project is organi
 
 ## Tips
 - If you’re unsure where to put something, check this layout first.  
-- Always test locally before submitting a PR — even if a feature isn’t fully implemented, you want to make sure your additions don’t break the engine.  
+- Always test locally before submitting a PR — even if a feature isn’t fully implemented, you want to make sure your additions don’t break the engine. (Note, testing locally is really hard, so i recommend making a fork of this project, as basically EVERYTHING is hosted on vercel.)  
 - Back up your work. Seriously. Backup is life.  
 
 ---
