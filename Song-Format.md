@@ -12,11 +12,11 @@ Alright, contributors — this is your cheat sheet for adding songs to the Epic 
 Heres an example of what a meta.json should look like. I'm not bothered explaining allat
 ```json
 {
-  "songName": "sansational",
-  "bpm": 130,
-  "scrollSpeed": 2,
-  "stage": "hall",
-  "characters": {
+  "songName": "sansational", // Song name goes here
+  "bpm": 130, // Song BPM, must be accurate or camera bops might be off
+  "scrollSpeed": 2, // How fast the notes scroll
+  "stage": "hall", // The stage used in the song
+  "characters": { // Self explanatory.
   "opChar": "template",
   "plrChar": "ic-bf"
   }
@@ -28,6 +28,20 @@ Heres an example of what a meta.json should look like. I'm not bothered explaini
 - Charts map notes to the song. Right now, it uses a format which is really simple to understand.
 Heres an example:
 ```
+["5.625","2","0","281.25"]
+["6","1","0","0"]
+["6.375","2","0","0"]
+["6.563","4","0","0"]
+["6.75","3","0","0"]
+["7.125","3","0","0"]
+["7.313","3","0","0"]
+...
+```
+Each note is in the format, [a, b, c, d]. with a b c and d meaning something, while also being a string.
+- a: The note time.
+- b: The strum the note is on. Goes 1 to 8.
+- c: The custom note name, if its a custom notetype.
+- d: Note hold length, in MS.
 
 ## Folder Location
 - All songs go in: `public/files/songs/`  
