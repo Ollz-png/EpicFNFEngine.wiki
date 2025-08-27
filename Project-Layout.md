@@ -6,8 +6,8 @@ Alright, here’s the lowdown on how the EAR (Epic AYS Remake) project is organi
 
 ## Assets Folder
 - `public/files/songs/` → All the songs go here. If you’re adding a new track, this is your home.  
-- `public/files/characters/` → Character sprites and animations (not fully implemented yet).  
-- `public/files/stages/` → Stage backgrounds (also not fully implemented yet).
+- `public/files/characters/` → Character sprites and animations
+- `public/files/stages/` → Stage backgrounds
 - `public/files/icons/` → Character icons (ALSO not fully implemented yet).    
 
 ## Notes on the Layout
