@@ -7,7 +7,7 @@ Alright, so you’re ready to contribute some epic stuff to EAR (Epic AYS Remake
 
 ## Adding Songs
 1. Place your song files in `public/files/songs/`.  
-2. Make sure your file names are clear, e.g., `sansational/` or `epic/` and NOT 'supercalagfesjfisehfisehbfSEBFOEBFSE/.  
+2. Make sure your file names are clear, e.g., `sansational/` or `epic/` and NOT 'supercalagfesjfisehfisehbfSEBFOEBFSE/'.  
 3. Test the song in the engine to make sure it plays correctly.  
 
 ## Adding Characters
@@ -28,7 +28,7 @@ Stages also aren’t fully implemented yet.
 ## Submitting a Pull Request
 1. Make sure your branch is up-to-date with `main`.  
 2. Submit your PR with a **clear title** and **description of what you added/changed**.  
-3. Wait for review before merging — we’ll make sure nothing breaks the engine.  
+3. Wait for review before merging — I'll make sure nothing breaks the engine.  
 
 ## Tips
 - Don’t touch `Project.pmp` unless you’re fixing bugs or adding engine features. Stick to assets.  
