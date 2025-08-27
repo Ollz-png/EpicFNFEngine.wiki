@@ -11,17 +11,14 @@ Alright, so you’re ready to contribute some epic stuff to EAR (Epic AYS Remake
 3. Test the song in the engine to make sure it plays correctly.  
 
 ## Adding Characters
-Characters aren’t fully implemented yet, but here’s the structure:  
 - Put .pms files in `public/files/characters/`.  
 - Test what you can locally — your sprites might not show up yet, but keeping them organized now prevents future chaos.  
 
 ## Adding Stages
-Stages also aren’t fully implemented yet.  
 - Place them in `public/files/stages/`.  
 - Even if they don’t appear in-game yet, adding them properly now means future updates will recognize them immediately.  
 
 ## Adding Icons
-- Put icons in `public/files/icons/`.  
 - Naming: match the character name or stage they belong to (`bf_icon.png`, `epic_stage_icon.png`). This needs updating. 
 - Again, they might not show in-game yet, but organization is key.  
 
