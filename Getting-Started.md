@@ -8,7 +8,6 @@ Alright, here’s how to get rolling with EAR (Epic AYS Remake):
 
 3. **Assets are pulled from GitHub**  
    - Songs, characters, and stages live in the `assets` folder on GitHub.  
-   - Heads up: **Chars and stages aren’t fully implemented in the code yet**, so they won’t show up in-game.  
    - Also, a lot of things are unfinished — expect some chaos, and that’s okay.
 
 4. **Testing your contributions**  
