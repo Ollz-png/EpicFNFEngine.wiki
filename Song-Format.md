@@ -1,4 +1,4 @@
-Alright, contributors — this is your cheat sheet for adding songs to the Epic AYS Remake. Follow this, and your tracks will actually play instead of breaking the engine.
+Right, this is what you need to follow when making the song.
 
 ## File Type
 - Songs should be in **`.mp3`** format.
